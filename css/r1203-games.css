@@ -96,3 +96,5 @@
 .rec.r-games .rg-category-nav .r-chips{flex-wrap:nowrap}
 .rec.r-games :is(.rg-hero-copy,.rg-guide-cta) .u-btn{width:fit-content;min-width:0;padding:13px 24px;box-sizing:border-box;line-height:1.2}
 .r-games img[src$="/brand/logomark.svg"]{filter:invert(1)!important}
+/* Balance the restored source headings at narrow widths. */
+.r-games .rg-section-head h2{text-wrap:balance}

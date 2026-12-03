@@ -1,0 +1,55 @@
+/* Follow-up: Studio fills the first viewport consistently on desktop and iOS. */
+.rec.c1204-studio .u5-crew{
+  min-height:calc(100vh - 108px)!important;
+  min-height:calc(100svh - 108px)!important;
+  box-sizing:border-box;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding-bottom:40px!important;
+}
+.rec.c1204-studio .u5-crew-row{
+  flex:none;
+  align-self:flex-start;
+  margin-top:auto;
+  margin-bottom:0;
+  padding-top:64px;
+}
+@media(max-width:734px){
+  .rec.c1204-studio .u5-crew{padding-bottom:32px!important}
+  .rec.c1204-studio .u5-crew-row{padding-top:40px}
+}
+/* News uses one black page background, including its gallery and footer. */
+.rec.c1204-news,
+.rec.c1204-news main,
+.rec.c1204-news main>.u-sec,
+.rec.c1204-news .afoot,
+.rec.c1204-news .anav .bmain,
+.rec.c1204-news .u-ln,
+.rec.c1204-news .u-ln.lt{background:#000;color:#f5f5f7}
+.rec.c1204-news .c1202-gallery .u-h48,
+.rec.c1204-news .afoot h3,
+.rec.c1204-news .afoot-cols a,
+.rec.c1204-news .afoot-brand .blogo,
+.rec.c1204-news .afoot-note,
+.rec.c1204-news .afoot-legal{color:#f5f5f7}
+.rec.c1204-news .afoot-top,
+.rec.c1204-news .afoot-legal{border-color:#333}
+.rec.c1204-news .afoot-soc a{background:#161617}
+.rec.c1204-news .afoot-soc img{filter:invert(1)}
+.rec.c1204-news .u-ln.lt .u-ln-t,
+.rec.c1204-news .u-ln.lt .u-ln-r a:not(.u-buy){color:#f5f5f7}
+.rec.c1204-news .u-ln.lt .u-ln-r a.on::after{background:#f5f5f7}
+@media(max-width:1100px){.rec.c1204-news .bhd.mopen .bmenu{background:#000}}
+
+/* Restore the original photograph; only the touchscreen insert is edited. */
+.rec .c1204-os-hero{position:relative;display:block!important;height:calc(100vh - 108px)!important;height:calc(100svh - 108px)!important;min-height:660px;overflow:hidden}
+.rec .c1204-os-hero>img{position:absolute;inset:0;width:100%!important;height:100%!important;max-height:none!important;margin:0!important;object-fit:cover!important;object-position:center!important;filter:grayscale(1)!important}
+.rec .c1204-os-hero figcaption{position:absolute!important;top:auto!important;bottom:7vh!important;left:0;right:0;margin-inline:auto;width:87.5%;transform:none!important;z-index:2;padding:0!important}
+.rec .c1204-os-hero h1{max-width:11ch}
+@media(max-width:734px){
+ .rec .c1204-os-hero{min-height:760px;height:calc(100svh - 108px)!important}
+ .rec .c1204-os-hero>img{object-position:70% center!important;opacity:.7}
+ .rec .c1204-os-hero figcaption{bottom:40px!important;top:auto!important}
+ .rec .c1204-os-hero h1{max-width:11ch;font-size:42px}
+}

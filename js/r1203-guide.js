@@ -1,17 +1,14 @@
-/* Explicit controls keep the lesson readable, keyboard accessible and motion optional. */
+/* Keep the original scoring GIFs, with a still canvas for reduced-motion users. */
 document.addEventListener('DOMContentLoaded',()=>{
- const scoring=document.querySelector('.g-scoring-panel');
- scoring?.querySelectorAll('.g-zone-panel').forEach(panel=>panel.hidden=panel.id!=='score-single');
- scoring?.querySelectorAll('button[data-score]').forEach(button=>button.addEventListener('click',()=>{
-  const selected=button.dataset.score;scoring.dataset.score=selected;
-  scoring.querySelectorAll('button[data-score]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
-  scoring.querySelectorAll('.g-zone-panel').forEach(panel=>panel.hidden=panel.id!=='score-'+selected);
- }));
- const player=document.querySelector('.g-throw-player');
- player?.querySelectorAll('.g-throw-panel').forEach(panel=>panel.hidden=panel.id!=='throw-0');
- player?.querySelectorAll('button[data-throw]').forEach(button=>button.addEventListener('click',()=>{
-  const selected=button.dataset.throw;
-  player.querySelectorAll('button[data-throw]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
-  player.querySelectorAll('.g-throw-panel').forEach(panel=>panel.hidden=panel.id!=='throw-'+selected);
- }));
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+ if(!reduce.matches)return;
+ document.querySelectorAll('.r1203-guide img.kg-board-animation').forEach(image=>{
+  const freeze=()=>{
+   if(!image.naturalWidth)return;
+   const canvas=document.createElement('canvas');canvas.width=image.naturalWidth;canvas.height=image.naturalHeight;canvas.className='kg-paused-animation';
+   canvas.setAttribute('role','img');canvas.setAttribute('aria-label',image.alt.replace(/ animation$/,''));
+   const ctx=canvas.getContext('2d');if(!ctx)return;ctx.drawImage(image,0,0);image.after(canvas);image.hidden=true;
+  };
+  if(image.complete)freeze();else image.addEventListener('load',freeze,{once:true});
+ });
 });

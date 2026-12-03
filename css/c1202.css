@@ -1,0 +1,45 @@
+/* December client corrections, scoped to the accepted preview. */
+.rec .u-pv-list button,.rec .u-pv-list p>b{color:#00df64}
+.rec .c1202-intro{margin:14px 0 0}.c1202-note{max-width:850px;margin:20px auto 0;color:#86868b;padding-inline:24px}
+.c1202-benefits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;padding:0;margin-top:32px}
+.c1202-benefits li{background:#161617;border-radius:28px;padding:32px}.c1202-benefits h3{font-size:28px;margin:18px 0 10px}.c1202-benefits p{color:#a1a1a6;line-height:1.5}
+.c1202-benefits svg,.c1202-symbol svg{width:64px;height:64px;stroke:#00df64;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.c1202-symbol{margin-bottom:24px}
+.rec .c1202-four{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:28px}.rec .c1202-four .u6-b{grid-column:auto;padding:28px;min-width:0}.rec .c1202-four h3{font-size:25px;overflow-wrap:normal}
+.rec .u-cmp-cols .u-col>.u-btn{margin-top:18px}.rec .u-cmp-cols .u-col>img{height:320px;width:240px;object-fit:contain;box-sizing:border-box}.rec .u-cmp-cols .u-col:nth-child(2)>img{padding-top:55px}.rec .u-cmp-cols .u-col:nth-child(3)>img{padding-top:120px;padding-bottom:59px}
+.rec .u5-crew-row{margin-top:64px;margin-bottom:40px}.rec .u5-crew{padding-bottom:40px}.rec .c1202-gear-copy{max-width:440px;margin:18px 0 26px;font-size:19px}
+.rec .u6-eco .u6-btn{margin:22px auto 0}.rec .u6-players .u6-btn{margin-top:24px}
+.rec.u4 main .u6-strips img,.rec.u4 main .u6-strips li:hover img,.rec.u4 main .c1123-scenes img{filter:none!important}
+.rec .c1202-gallery{background:#f5f5f7;color:#1d1d1f}.rec .c1202-gallery .u-h48{color:#1d1d1f}
+.c1202-pager{position:relative}.c1202-controls{display:flex;justify-content:flex-end;gap:12px;width:87.5%;max-width:1260px;margin:22px auto 0}.c1202-controls button{border:0;border-radius:50%;width:48px;height:48px;background:#333;color:white;font-size:28px;cursor:pointer}.c1202-controls button:focus-visible{outline:3px solid #0071e3;outline-offset:4px}
+.c1202-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.rec .u5-phone>span{padding:0!important;overflow:hidden;aspect-ratio:440/956;height:auto!important}.rec .u5-phone>span img{width:100%!important;height:100%!important;object-fit:cover!important;display:block}.rec .u5-phone>span::before,.rec .u5-phone>span::after{display:none}
+.rec .c1202-os-hero{background:#000}.rec .c1202-os-hero>img{object-fit:contain!important;object-position:right center!important;width:58%!important;margin-left:auto;filter:none!important}.rec .c1202-os-hero figcaption{max-width:1260px}.rec .c1202-os-hero h1{max-width:10ch;font-size:clamp(40px,5vw,72px)}
+.rec .c1202-os-hero .u-p21{max-width:36ch}
+@media(min-width:1500px){.c1202-controls{position:absolute;top:50%;left:2%;width:96%;max-width:none;justify-content:space-between;pointer-events:none}.c1202-controls button{pointer-events:auto}}
+@media(max-width:1068px){.rec .c1202-four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:734px){
+ .c1202-benefits,.rec .c1202-four{grid-template-columns:1fr}.rec .u-cmp-cols .u-col>img{height:220px;width:165px}.rec .u-cmp-cols .u-col:nth-child(2)>img{padding-top:38px}.rec .u-cmp-cols .u-col:nth-child(3)>img{padding-top:82px;padding-bottom:40px}
+ .rec .u5-phones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;gap:20px;max-width:87.5%;margin-inline:auto;padding:0}.rec .u5-phones .u5-phone{margin:0;min-width:0}.rec .u5-phones .u5-phone span{width:100%}
+ .rec .c1202-os-hero{height:auto!important;display:flex;flex-direction:column}.rec .c1202-os-hero>img{width:100%!important;order:2;margin-top:28px}.rec .c1202-os-hero figcaption{position:static!important;padding:48px 0 0;width:87.5%;transform:none!important}.rec .c1202-os-hero h1{max-width:none;font-size:42px}.rec .u5-crew-row{margin-top:40px}
+ .rec .u6-phones{display:grid;grid-template-columns:1fr;overflow:visible;gap:32px}.rec .u6-phones .u5-phone{display:grid;grid-template-columns:110px minmax(0,1fr);gap:20px;width:100%;align-items:center}.rec .u6-phones figcaption{text-align:left;margin:0}
+}
+.rec .c1202-app-hero{display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:40px;padding-inline:6.25%!important}.rec .c1202-app-copy{width:100%;text-align:left}.rec .c1202-app-copy h1{font-size:clamp(38px,4.2vw,64px)}.rec .c1202-app-copy .u5-appbtns{justify-content:flex-start}.rec .c1202-app-hero .u5-phones{margin:0;padding:0;gap:18px}.rec .c1202-app-hero .u5-phone span{width:clamp(100px,12vw,180px)}
+.rec .u6-phones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;overflow:visible}.rec .u6-phones .u5-phone{display:grid;grid-template-columns:130px minmax(0,1fr);gap:28px;width:100%;padding:28px;border-radius:28px;background:rgba(128,128,128,.06);box-sizing:border-box;align-items:center}.rec .u6-phones .u6-shot{width:130px}.rec .u6-phones figcaption{text-align:left;font-size:17px}.rec .u6-phones figcaption b{display:block;font-size:25px;margin-bottom:12px}
+.rec .c1202-game-block .u-gm-cat{margin-top:0}.rec .c1202-game-block .u-gm-cat h2{font-size:36px;margin-bottom:12px}.rec .c1202-game-block .u-cards-track{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding:0;transform:none!important;animation:none!important;width:87.5%;max-width:1260px;margin:auto}.rec .c1202-game-block .u-cards{padding:0;width:100%;overflow:visible}.rec .c1202-game-block .u-cards li{width:auto!important;min-width:0}.rec .c1202-game-block .u-card-im{height:auto!important;aspect-ratio:375/275}.rec .c1202-game-block .u-card-im img{width:100%;height:100%;object-fit:cover}.rec .c1202-game-block .u6-gm{margin-top:28px;max-width:1260px}.rec .c1202-game-block .u6-gm img{width:100%;max-width:800px;aspect-ratio:16/9;object-fit:contain;display:block;margin:auto;background:#161617;border-radius:28px}
+.rec .c1202-pager li[hidden]{display:none!important}.c1202-controls span{align-self:center;min-width:60px;text-align:center;font-size:14px}.c1202-controls{align-items:center}.c1202-language{display:flex;gap:12px;justify-content:flex-end;padding:12px 6.25%;background:#111;color:#ddd;font:14px/1.4 Arial,sans-serif}.c1202-language a{padding:8px 4px;color:inherit}.c1202-language a[aria-current]{color:#00df64;text-decoration:underline;text-underline-offset:5px}
+html[lang="ja"] .rec,html[lang="zh-CN"] .rec{font-family:"Hanken Grotesk","Noto Sans CJK JP","Noto Sans CJK SC","Hiragino Sans","PingFang SC",sans-serif}html:not([lang="en"]) .rec :is(.u6-btn,.u-btn,.u5-btn,.u-buy){white-space:normal!important;line-height:1.2!important;font-size:15px!important}html:not([lang="en"]) .rec .u-pv-list button{white-space:normal;font-size:14px}html:not([lang="en"]) .u6-home-cover .u6-hero-t h1{white-space:normal}
+@media(min-width:1500px){.c1202-controls span{position:absolute;top:260px;left:calc(50% - 30px)}}
+@media(max-width:734px){.rec .c1202-app-hero{grid-template-columns:1fr}.rec .c1202-app-hero .u5-phones{display:flex;max-width:100%;gap:10px}.rec .c1202-app-hero .u5-phone span{width:25vw}.rec .u6-phones{grid-template-columns:1fr}.rec .u6-phones .u5-phone{grid-template-columns:100px minmax(0,1fr);padding:18px;gap:18px}.rec .u6-phones .u6-shot{width:100px}.rec .u6-phones figcaption{font-size:15px}.rec .u6-phones figcaption b{font-size:21px}.rec .c1202-game-block .u-cards-track{grid-template-columns:1fr}.c1202-language{justify-content:center}}
+/* Equal target widths preserve the actual proportions of the three models. */
+.rec .u-cmp-cols .u-col:nth-child(3)>img{padding-top:0;padding-bottom:0}
+.rec .c1202-os-hero figcaption{top:50%;bottom:auto!important;transform:translateY(-50%)}
+.rec .u5-crew{min-height:0!important}
+@media(max-width:734px){.rec .c1202-os-hero figcaption{transform:none}.rec .u5-crew{padding-top:36px;padding-bottom:32px}}
+.rec .u-cmp-cols .u-col:nth-child(3)>img{padding-top:35px;padding-bottom:35px}
+@media(max-width:734px){.rec .u-cmp-cols .u-col:nth-child(3)>img{padding-top:24px;padding-bottom:24px}}
+.c1202-lang-select select{background:#111;color:#ddd;border:1px solid #555;border-radius:8px;min-height:36px;padding:6px;font:14px/1.2 inherit;max-width:92px}.c1202-lang-select select:focus-visible{outline:2px solid #00df64;outline-offset:3px}
+@media(max-width:734px){.c1202-lang-select select{max-width:78px;min-height:44px;padding:4px}.rec .bicons{gap:10px}.rec .blogo{gap:8px}.rec .blogo .logo-word{width:104px}}
+/* CJK headings keep complete phrases legible within the shared hero layout. */
+html:lang(ja) .c1202-os-hero h1{font-size:clamp(36px,4vw,58px);line-height:1.25;word-break:normal;overflow-wrap:anywhere}
+html:lang(ja) .c1202-app-hero h1{line-height:1.25}

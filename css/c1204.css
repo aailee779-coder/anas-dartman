@@ -53,3 +53,7 @@
  .rec .c1204-os-hero figcaption{bottom:40px!important;top:auto!important}
  .rec .c1204-os-hero h1{max-width:11ch;font-size:42px}
 }
+/* Windows scrollbars use the same dark canvas as the reference. */
+html:has(.c1204-studio),html:has(.c1204-news),html:has(.c1204-os-hero){color-scheme:dark;scrollbar-color:#555 #000}
+html:has(.c1204-studio)::-webkit-scrollbar,html:has(.c1204-news)::-webkit-scrollbar,html:has(.c1204-os-hero)::-webkit-scrollbar{background:#000}
+html:has(.c1204-studio)::-webkit-scrollbar-thumb,html:has(.c1204-news)::-webkit-scrollbar-thumb,html:has(.c1204-os-hero)::-webkit-scrollbar-thumb{background:#555;border:3px solid #000;border-radius:8px}

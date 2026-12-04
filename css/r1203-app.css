@@ -46,3 +46,13 @@
 .ra-download img.ra-store-qr{display:block;width:100%;height:auto;aspect-ratio:1;margin:0;border-radius:12px;background:#fff;image-rendering:pixelated}
 .ra-store-download>.r-button{width:100%;padding-inline:12px;white-space:nowrap}
 @media(max-width:734px){.ra-download-stores{grid-template-columns:repeat(2,minmax(0,160px));gap:16px}}
+
+/* Shared text rows keep the two feature images level as titles wrap. */
+@media(min-width:735px){
+ .ra-community-grid{grid-template-rows:auto auto auto 556px;row-gap:0;column-gap:24px}
+ .ra-community,.ra-effects{display:grid;grid-template-rows:subgrid;grid-row:span 4;height:auto}
+ .ra-social-visual,.ra-effects>.ra-original{height:520px;min-height:0;margin-top:36px;align-self:start}
+ .ra-social-visual>.ra-original{height:100%}
+ .ra-social-visual img,.ra-effects>.ra-original img{height:100%;max-height:none}
+}
+@media(max-width:734px){.ra-community,.ra-effects{height:auto}}

@@ -1,2 +1,7 @@
-/* ED OS: keep the existing action row and align its button to the right. */
-#os>.u-w>.c1204-os-learn{display:flex!important;margin-left:auto}
+/* Keep the introduction directly under the heading, with its action alongside. */
+#os>.u-w{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"eyebrow eyebrow" "heading heading" "intro action";column-gap:32px;align-items:center}
+#os>.u-w>.u-eb{grid-area:eyebrow}
+#os>.u-w>.u-h48{grid-area:heading;margin-bottom:8px}
+#os>.u-w>.c1202-intro{grid-area:intro;margin:0}
+#os>.u-w>.c1204-os-learn{grid-area:action;display:flex!important;margin:0;justify-self:end}
+@media(max-width:734px){#os>.u-w{grid-template-columns:minmax(0,1fr);grid-template-areas:"eyebrow" "heading" "intro" "action";column-gap:0}#os>.u-w>.c1204-os-learn{margin-top:16px}}

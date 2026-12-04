@@ -56,3 +56,6 @@
  .ra-social-visual img,.ra-effects>.ra-original img{height:100%;max-height:none}
 }
 @media(max-width:734px){.ra-community,.ra-effects{height:auto}}
+
+/* Show the complete effects artwork inside the aligned media panel. */
+.ra-effects>.ra-original img{width:auto;max-width:100%;margin-inline:auto;object-fit:contain;object-position:center top}

@@ -39,3 +39,10 @@
 @keyframes ra-photo-scan{0%,100%{translate:0 0;opacity:0}20%,80%{opacity:.7}50%{translate:0 70px}}
 @media(max-width:734px){.ra-scan-visual{height:430px;min-height:0}.ra-profile-card{height:350px;display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center;padding:24px 20px 0}.ra-profile-card>div{margin:0;align-self:start;padding-top:10px}.ra-profile-card h3{font-size:22px}.ra-profile-card .ra-phone{width:150px;align-self:start;margin-top:20px}.ra-profile-card:first-child{display:flex;height:430px;padding:28px 28px 0}.ra-profile-card:first-child>div{padding:0}.ra-profile-card .ra-original{margin-top:16px;flex:1;width:calc(100% + 56px)}.ra-profile-card .ra-original img{height:100%;max-height:330px;object-fit:cover}.ra-ranking-visual>.ra-original{max-width:330px}.ra-social-visual{margin-inline:-24px}.ra-community{height:770px}.ra-effects{height:770px}}
 .ra-download img.ra-download-logo{filter:invert(1);border-radius:0}
+
+/* Scannable store downloads, paired with the existing direct links. */
+.ra-download-stores{display:grid;grid-template-columns:repeat(2,minmax(0,208px));justify-content:center;gap:32px;margin-top:34px}
+.ra-store-download{min-width:0;display:flex;flex-direction:column;align-items:center;gap:18px}
+.ra-download img.ra-store-qr{display:block;width:100%;height:auto;aspect-ratio:1;margin:0;border-radius:12px;background:#fff;image-rendering:pixelated}
+.ra-store-download>.r-button{width:100%;padding-inline:12px;white-space:nowrap}
+@media(max-width:734px){.ra-download-stores{grid-template-columns:repeat(2,minmax(0,160px));gap:16px}}

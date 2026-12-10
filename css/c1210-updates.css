@@ -1,0 +1,13 @@
+/* Client corrections, 10 December: retain existing content and visual language. */
+.c1205-card.c1210-icon-card{align-items:center;justify-content:center;text-align:center;min-height:260px;padding:30px 24px 26px;gap:20px}
+.c1210-feature-icon{display:block;width:64px;height:64px;fill:none;stroke:#00df64;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.c1205-card.c1210-icon-card .c1205-copy{padding:0}
+.rec #u-sp-t .c1210-heading-line{display:block;white-space:nowrap}
+.rec .c1204-os-hero h1{max-width:none;width:max-content;max-width:100%;font-size:clamp(36px,5vw,72px)}
+.rec .c1204-os-hero h1 span{display:block;white-space:nowrap}
+.ra-hero-copy .r-lead{max-width:480px;line-height:1.55}
+.rec.r-games .rg-connected-single .rg-grid{grid-template-columns:minmax(0,1fr)}
+.rg-connected-single .rg-card-feature{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:start}
+.rg-connected-single .rg-card-feature>.rg-screen{height:auto;align-self:start}
+.rg-connected-single .rg-card-feature>.rg-screen img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#000}
+@media(max-width:734px){.c1205-card.c1210-icon-card{min-height:240px}.rec #u-sp-t{font-size:clamp(26px,5.5vw,42px)}.rec .c1204-os-hero h1{font-size:clamp(30px,7vw,42px)}.rg-connected-single .rg-card-feature{grid-template-columns:1fr}}

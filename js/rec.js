@@ -13,11 +13,26 @@ document.addEventListener('DOMContentLoaded', () => {
     li.addEventListener('mouseenter', () => { if (!desk()) return; clearTimeout(t); close(li); li.classList.add('open'); b.setAttribute('aria-expanded', 'true'); });
     li.addEventListener('mouseleave', () => { if (!desk()) return; t = setTimeout(() => { li.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); }, 140); });
   });
-  d.addEventListener('click', e => { if (!e.target.closest('.bmenu')) close(); });
-  d.addEventListener('keydown', e => { if (e.key === 'Escape') { close(); hd && hd.classList.remove('mopen'); } });
   const burger = $('[data-bburger]');
-  burger && burger.addEventListener('click', () => { const o = hd.classList.toggle('mopen'); burger.setAttribute('aria-expanded', o); d.body.style.overflow = o ? 'hidden' : ''; });
-  $$('.bmenu a').forEach(a => a.addEventListener('click', () => { hd.classList.remove('mopen'); d.body.style.overflow = ''; close(); }));
+  let previousOverflow = null;
+  const closeMobile = (focus = false) => {
+    const wasOpen = hd?.classList.contains('mopen');
+    hd?.classList.remove('mopen');
+    burger?.setAttribute('aria-expanded', 'false');
+    if (previousOverflow !== null) { d.body.style.overflow = previousOverflow; previousOverflow = null; }
+    if (focus && wasOpen) burger?.focus();
+  };
+  d.addEventListener('click', e => { if (!e.target.closest('.bmenu')) close(); });
+  d.addEventListener('keydown', e => { if (e.key === 'Escape') { close(); closeMobile(true); } });
+  burger?.addEventListener('click', () => {
+    const open = !hd.classList.contains('mopen');
+    if (!open) { closeMobile(); return; }
+    previousOverflow = d.body.style.overflow;
+    hd.classList.add('mopen'); burger.setAttribute('aria-expanded', 'true'); d.body.style.overflow = 'hidden';
+  });
+  $$('.bmenu a').forEach(a => a.addEventListener('click', () => { closeMobile(); close(); }));
+  matchMedia('(min-width: 1101px)').addEventListener('change', e => { if (e.matches) { close(); closeMobile(); } });
+
 
   /* sticky sub-nav: highlight the section in view */
   $$('.bsubnav').forEach(nav => {

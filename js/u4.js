@@ -126,12 +126,30 @@ document.addEventListener('DOMContentLoaded', () => {
     /* phones: get out of the way while reading (scroll down), come back on scroll up */
     let y0 = scrollY; addEventListener('scroll', () => { const y = scrollY; if (innerWidth < 735 && Math.abs(y - y0) > 6) { fc.classList.toggle('hid', y > y0); y0 = y; } }, { passive: true }); }
 
-  /* venue finder: filter by type */
+  /* Preview venues have type/model data; live locations are available in the app. */
   $$('[data-ufinder]').forEach(f => {
     const items = $$('.u-sf-list li[data-type]', f), empty = $('.u-sf-empty', f), chips = $$('.u-sf-chips button', f);
-    chips.forEach(c => c.addEventListener('click', () => { chips.forEach(x => x.classList.toggle('on', x === c)); let n = 0;
-      items.forEach(li => { const on = c.dataset.f === 'all' || li.dataset.type === c.dataset.f; li.hidden = !on; if (on) n++; }); empty.hidden = n > 0; }));
-    const form = $('.u-sf-form', f); if (form) form.addEventListener('submit', e => e.preventDefault());
+    const form = $('.u-sf-form', f), query = $('input[type="search"]', form);
+    let type = 'all';
+    const filter = () => {
+      const text = (query?.value || '').trim().toLocaleLowerCase();
+      let count = 0;
+      items.forEach(li => {
+        const show = (type === 'all' || li.dataset.type === type) && (!text || li.textContent.toLocaleLowerCase().includes(text));
+        li.hidden = !show; if (show) count++;
+      });
+      empty.hidden = count > 0;
+      $('b', empty).textContent = text ? 'No matching preview venues.' : 'No venues of this type yet.';
+      $('span', empty).textContent = 'For live venue locations and addresses, use the DARTMAN app.';
+      chips.forEach(c => c.setAttribute('aria-pressed', c.dataset.f === type));
+    };
+    chips.forEach(c => c.addEventListener('click', () => {
+      type = c.dataset.f;
+      chips.forEach(x => x.classList.toggle('on', x === c)); filter();
+    }));
+    form?.addEventListener('submit', e => { e.preventDefault(); filter(); });
+    query?.addEventListener('input', filter);
+    filter();
   });
 
   /* event filter */

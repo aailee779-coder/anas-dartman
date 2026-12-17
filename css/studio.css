@@ -3,7 +3,7 @@
 .st-stage-wrap{position:absolute;left:0;right:0;top:calc(var(--nav-h) + 20px);bottom:clamp(250px,34svh,320px);display:grid;place-items:center;z-index:0}
 .st-stage{position:relative;width:min(600px,86vw,calc(100svh - var(--nav-h) - 360px));min-width:240px;aspect-ratio:1;display:grid;place-items:center;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s var(--ease-out)}
 .st-ring{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:invert(1);opacity:.85;animation:st-spin 40s linear infinite}
-.st-ox{width:44%;aspect-ratio:1;background:#fff;-webkit-mask:url(/anas-dartman/assets/brand/logomark.svg) center/contain no-repeat;mask:url(/anas-dartman/assets/brand/logomark.svg) center/contain no-repeat;filter:drop-shadow(0 0 60px rgba(223,80,192,.35))}
+.st-ox{width:44%;aspect-ratio:1;background:#fff;-webkit-mask:url(/assets/brand/logomark.svg) center/contain no-repeat;mask:url(/assets/brand/logomark.svg) center/contain no-repeat;filter:drop-shadow(0 0 60px rgba(223,80,192,.35))}
 .st-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 50% 44%,rgba(223,80,192,.16),transparent 70%),linear-gradient(0deg,#000 8%,transparent 46%);pointer-events:none;z-index:1}
 .st-hero-copy{position:relative;z-index:2}
 .st-hero-copy .intro{max-width:620px;margin:20px auto 0}

@@ -162,8 +162,8 @@ main{display:block}
 
 /* logo: brand SVGs used as masks so they take currentColor */
 .logo-mark,.logo-word{display:inline-block;background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
-.logo-mark{--m:url(/anas-dartman/assets/brand/logomark.svg);width:26px;height:26px}
-.logo-word{--m:url(/anas-dartman/assets/brand/logotype.svg);width:104px;height:14px}
+.logo-mark{--m:url(/assets/brand/logomark.svg);width:26px;height:26px}
+.logo-word{--m:url(/assets/brand/logotype.svg);width:104px;height:14px}
 .logo-word.big{width:100%;height:auto;aspect-ratio:7.3/1;color:#161616}
 
 /* ===== mobile pass (v1.2) ===== */

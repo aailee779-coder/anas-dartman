@@ -364,7 +364,7 @@ a.bcard:hover .im img{transform:scale(1.05)}
 .bhero .vsound{top:20px!important;bottom:auto!important;z-index:3}
 .bhero>video{opacity:0;transition:opacity 1s var(--ease-soft)}
 .bhero>video.is-ready{opacity:1}
-.bhero.has-video{background:#000 url(/anas-dartman/assets/video/b-hero-poster.webp) center/cover no-repeat}
+.bhero.has-video{background:#000 url(/assets/video/b-hero-poster.webp) center/cover no-repeat}
 
 /* =====================================================================
    v3 — her new direction (2026-10-11): six sections, THREE colours only

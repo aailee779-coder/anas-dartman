@@ -16,8 +16,8 @@
 .ua.u4 :is(.u-slide img,.u-chap-hero img,.u-intro2 img,.u-card-im.p img,.u-card-im.v video,.u-chap2 .u-full img,.u-up2-fig img,.u-dev-scr img.gr,.u-step-im img.gr){filter:none!important}
 /* x / o pattern behind the hero, the earn box and the quote */
 .ua .u-hero,.ua .u-box,.ua .u-q{position:relative;overflow:hidden;isolation:isolate}
-.ua .u-hero::before,.ua .u-box::before{content:"";position:absolute;inset:0;z-index:-1;background:url(/anas-dartman/assets/brand/pattern-cycle.svg) center/560px repeat;opacity:.07;filter:invert(1);pointer-events:none}
-.ua .u-q::before{content:"";position:absolute;inset:0;z-index:-1;background:url(/anas-dartman/assets/brand/pattern-cycle.svg) center/560px repeat;opacity:.05;pointer-events:none}
+.ua .u-hero::before,.ua .u-box::before{content:"";position:absolute;inset:0;z-index:-1;background:url(/assets/brand/pattern-cycle.svg) center/560px repeat;opacity:.07;filter:invert(1);pointer-events:none}
+.ua .u-q::before{content:"";position:absolute;inset:0;z-index:-1;background:url(/assets/brand/pattern-cycle.svg) center/560px repeat;opacity:.05;pointer-events:none}
 /* our film, one tap away */
 .ua-film-btn{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:9px 18px 9px 10px;border-radius:999px;font-size:14px;font-weight:600;color:#f5f5f7;box-shadow:inset 0 0 0 1px rgba(255,255,255,.28);transition:box-shadow .3s,background .3s}
 .ua-film-btn:hover{background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px #E46A58}

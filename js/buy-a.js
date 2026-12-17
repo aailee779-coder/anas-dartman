@@ -4,14 +4,14 @@ document.addEventListener('DOMContentLoaded', () => {
   const root = $('[data-buy]'); if (!root) return;
   const PRICE = 3999, fmt = n => '$' + n.toLocaleString('en-US');
   const shared = [
-    ['/anas-dartman/assets/img/packshots/edmini-side-views-cutout-1600.webp', 'Front and slim side profiles'],
-    ['/anas-dartman/assets/img/packshots/edmini-side-open-cutout-1600.webp', 'Modular cabinet, opened'],
-    ['/anas-dartman/assets/img/b/led-target.webp', 'Backlit LED target'],
-    ['/anas-dartman/assets/img/b/os-screen.webp', 'DM OS on the 21.5-inch touch screen'],
-    ['/anas-dartman/assets/img/packshots/edmini-boards-five-a-cutout-1600.webp', 'Target panels in five looks'],
-    ['/anas-dartman/assets/img/packshots/edmini-exploded-flatlay-1600.webp', 'Every part, laid out']
+    ['/assets/img/packshots/edmini-side-views-cutout-1600.webp', 'Front and slim side profiles'],
+    ['/assets/img/packshots/edmini-side-open-cutout-1600.webp', 'Modular cabinet, opened'],
+    ['/assets/img/b/led-target.webp', 'Backlit LED target'],
+    ['/assets/img/b/os-screen.webp', 'DM OS on the 21.5-inch touch screen'],
+    ['/assets/img/packshots/edmini-boards-five-a-cutout-1600.webp', 'Target panels in five looks'],
+    ['/assets/img/packshots/edmini-exploded-flatlay-1600.webp', 'Every part, laid out']
   ];
-  const photos = c => [[`/anas-dartman/assets/img/colours/finish-${c}-plain-1600.webp`, `EDmini Max in ${c}`], [`/anas-dartman/assets/img/colours/finish-${c}-1600.webp`, `EDmini Max in ${c} on a studio wall`], ...shared];
+  const photos = c => [[`/assets/img/colours/finish-${c}-plain-1600.webp`, `EDmini Max in ${c}`], [`/assets/img/colours/finish-${c}-1600.webp`, `EDmini Max in ${c} on a studio wall`], ...shared];
 
   const imgs = $('.buy-imgs', root), thumbs = $('.buy-thumbs', root), count = $('.buy-count', root);
   let color = 'silver', name = 'Silver', qty = 1, idx = 0, list = [];
@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
     $('[data-qty-out]').textContent = qty;
     $$('[data-sum-sub],[data-sum-total],[data-bar-total],[data-bag-total],[data-bag-total2]').forEach(e => e.textContent = total);
     $('[data-bag-desc]').textContent = `${name} · Qty ${qty}`;
-    $('[data-bag-img]').src = `/anas-dartman/assets/img/colours/finish-${color}-plain-800.webp`;
+    $('[data-bag-img]').src = `/assets/img/colours/finish-${color}-plain-800.webp`;
     $('[data-qty="-1"]').disabled = qty <= 1; $('[data-qty="1"]').disabled = qty >= 10;
   };
   $$('[data-color]', root).forEach(b => b.addEventListener('click', () => {

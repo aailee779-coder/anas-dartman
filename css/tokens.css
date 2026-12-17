@@ -1,6 +1,6 @@
 /* DARTMAN design tokens — from Brand Guidebook V2.1 (Aug 2026) + Apple Watch page measurements (_research/apple-teardown.md)
    Rule from the VI: base colours (black / grey / white and their tints) ≥ 85% of any layout; accents ≤ 15%, never large backgrounds. */
-@font-face{font-family:"Hanken Grotesk";src:url(/anas-dartman/fonts/HankenGrotesk-VariableFont_wght.ttf) format("truetype-variations"),url(/anas-dartman/fonts/HankenGrotesk-VariableFont_wght.ttf) format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(/fonts/HankenGrotesk-VariableFont_wght.ttf) format("truetype-variations"),url(/fonts/HankenGrotesk-VariableFont_wght.ttf) format("truetype");font-weight:100 900;font-style:normal;font-display:swap}
 
 :root{
   /* — brand base (VI p.21) — */

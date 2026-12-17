@@ -2,7 +2,7 @@
 .ab-hero{position:relative;overflow:hidden;min-height:max(640px,88svh);display:flex;align-items:center;padding:calc(var(--nav-h) + 64px) 0 80px}
 .ab-hero-in{position:relative}
 .ab-hero .intro{max-width:640px;margin:22px auto 0}
-.ab-mark{display:block;width:88px;height:88px;margin:0 auto 28px;background:var(--ink);-webkit-mask:url(/anas-dartman/assets/brand/logomark.svg) center/contain no-repeat;mask:url(/anas-dartman/assets/brand/logomark.svg) center/contain no-repeat}
+.ab-mark{display:block;width:88px;height:88px;margin:0 auto 28px;background:var(--ink);-webkit-mask:url(/assets/brand/logomark.svg) center/contain no-repeat;mask:url(/assets/brand/logomark.svg) center/contain no-repeat}
 
 .ab-head{max-width:760px;margin-bottom:56px}
 .ab-head.center{margin-inline:auto}

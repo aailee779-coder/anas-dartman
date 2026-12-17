@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   show();section.append(controls);
  });
  // Global News menu opens the dedicated third-level collection pages.
- document.querySelectorAll('a[href]').forEach(a=>{const map={'/anas-dartman/recommended/event/#events':'/anas-dartman/recommended/event/events/','/anas-dartman/recommended/event/#cases':'/anas-dartman/recommended/event/cases/','/anas-dartman/recommended/event/#news':'/anas-dartman/recommended/event/news/'};for(const [from,to] of Object.entries(map)){if(a.getAttribute('href').endsWith(from)&&!a.closest('.u-ln'))a.href=a.getAttribute('href').replace(from,to);}});
+ document.querySelectorAll('a[href]').forEach(a=>{const map={'/recommended/event/#events':'/recommended/event/events/','/recommended/event/#cases':'/recommended/event/cases/','/recommended/event/#news':'/recommended/event/news/'};for(const [from,to] of Object.entries(map)){if(a.getAttribute('href').endsWith(from)&&!a.closest('.u-ln'))a.href=a.getAttribute('href').replace(from,to);}});
 });
 document.addEventListener('DOMContentLoaded',()=>{
  document.querySelectorAll('[data-language]').forEach(select=>select.addEventListener('change',()=>{location.href=select.value+location.hash;}));

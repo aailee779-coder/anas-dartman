@@ -100,7 +100,7 @@ document.addEventListener('DOMContentLoaded', () => {
       verdict.innerHTML = all ? `<span class="ok">Yes.</span> ${n} machine${n > 1 ? 's' : ''} fit${n > 1 ? '' : 's'} here.` : `<span class="no">Not quite.</span> ${!okW ? 'The wall is too narrow.' : !okH ? 'Check the ceiling.' : 'This room needs more depth.'}`;
       list.innerHTML = reasons.map(([ok, t]) => `<li class="${ok ? '' : 'bad'}"><span>${t}</span></li>`).join('');
       const q = new URLSearchParams({ w: Math.round(W), d: Math.round(D), h: Math.round(H), fit: n });
-      cta.href = '/anas-dartman/space/partner/?' + q.toString() + '#plan';
+      cta.href = '/space/partner/?' + q.toString() + '#plan';
       cta.textContent = all ? 'Get a layout for this room' : 'Ask us about this room';
       cta.hidden = false;
       draw(W, D, n);
